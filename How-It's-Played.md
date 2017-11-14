@@ -1,3 +1,8 @@
+Setup:
+Add a join point with /infection setjoin.
+Add spawn points with /infection setspawn.
+Change config.yml to your likeing.
+
 Joining phase:
 This phase is before the game starts and players are joining the game, preparing to start.
 
